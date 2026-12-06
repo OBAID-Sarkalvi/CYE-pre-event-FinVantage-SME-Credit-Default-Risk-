@@ -1,0 +1,16 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Guidelines, rulebooks, drafts & duplicate files
+Guide-Lines.txt
+AI_Challenge_Rulebook.pdf
+TECHNICAL_SUMMARY.docx
+Obaid-Ur-Rehman-PIEAS-OBAID_ZOHAIR-AI-Disclosue.md
+Obaid_Ur_rehman_ PIEAS-Obaid-Ahmed-AI-Disclosue.pdf
+*.zip
